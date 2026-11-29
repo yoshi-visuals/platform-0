@@ -1,5 +1,7 @@
 # PLATFORM 0
 
+[![PLATFORM 0](ogp.jpg)](https://yoshi-visuals.github.io/platform-0/)
+
 **Live demo: https://yoshi-visuals.github.io/platform-0/**
 
 A 60-second short about a split-flap departure board hanging over a late-night "Platform 0",
